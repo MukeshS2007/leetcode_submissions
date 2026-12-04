@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 | [0853-car-fleet](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 | [0853-car-fleet](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1673-find-the-most-competitive-subsequence) |
 ## Range Minimum/Maximum Query
 |  |
@@ -50,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
+## String
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
