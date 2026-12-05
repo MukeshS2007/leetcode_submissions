@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 | [0853-car-fleet](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
@@ -58,11 +59,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 ## Math
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0227-basic-calculator-ii) |
 ## Recursion
 |  |
 | ------- |
