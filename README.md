@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1673-find-the-most-competitive-subsequence) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Two Pointers
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1673-find-the-most-competitive-subsequence) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0933-number-of-recent-calls) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
@@ -87,5 +90,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
