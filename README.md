@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
+| [0649-dota2-senate](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0649-dota2-senate) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1673-find-the-most-competitive-subsequence) |
 ## Range Minimum/Maximum Query
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
+| [0649-dota2-senate](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0649-dota2-senate) |
 ## Math
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2073-time-needed-to-buy-tickets) |
