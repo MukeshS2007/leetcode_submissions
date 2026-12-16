@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1670-design-front-middle-back-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1670-design-front-middle-back-queue) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
