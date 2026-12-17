@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
+| [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0523-continuous-subarray-sum) |
 | [0622-design-circular-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0622-design-circular-queue) |
 | [0853-car-fleet](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0853-car-fleet) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
 ## Stack
 |  |
@@ -167,10 +169,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0523-continuous-subarray-sum) |
 ## Binary Search
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
