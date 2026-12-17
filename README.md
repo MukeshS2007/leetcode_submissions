@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
+| [0424-longest-repeating-character-replacement](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0649-dota2-senate](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0649-dota2-senate) |
 ## Math
 |  |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
+| [0424-longest-repeating-character-replacement](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Heap (Priority Queue)
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0001-two-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0523-continuous-subarray-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0523-continuous-subarray-sum) |
 ## Prefix Sum
 |  |
