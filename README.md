@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
 ## Design
 |  |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 | [0622-design-circular-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0622-design-circular-queue) |
 | [1670-design-front-middle-back-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1670-design-front-middle-back-queue) |
 ## Doubly-Linked List
