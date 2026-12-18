@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0206-reverse-linked-list) |
+| [0328-odd-even-linked-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0622-design-circular-queue) |
 | [1670-design-front-middle-back-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1670-design-front-middle-back-queue) |
 ## Doubly-Linked List
