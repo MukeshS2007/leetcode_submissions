@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0027-remove-element](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0086-partition-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0086-partition-list) |
