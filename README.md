@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0649-dota2-senate](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0649-dota2-senate) |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Math
 |  |
