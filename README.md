@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0086-partition-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0086-partition-list) |
 | [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
 ## Stack
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0024-swap-nodes-in-pairs) |
+| [0086-partition-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 | [0622-design-circular-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0622-design-circular-queue) |
