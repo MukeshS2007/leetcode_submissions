@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
 | [1004-max-consecutive-ones-iii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1670-design-front-middle-back-queue](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1670-design-front-middle-back-queue) |
 | [1672-richest-customer-wealth](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1672-richest-customer-wealth) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1673-find-the-most-competitive-subsequence) |
