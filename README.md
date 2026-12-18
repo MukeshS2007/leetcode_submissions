@@ -89,12 +89,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0002-add-two-numbers) |
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0227-basic-calculator-ii) |
 | [0523-continuous-subarray-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0523-continuous-subarray-sum) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0224-basic-calculator) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0024-swap-nodes-in-pairs) |
 | [0092-reverse-linked-list-ii](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0092-reverse-linked-list-ii) |
