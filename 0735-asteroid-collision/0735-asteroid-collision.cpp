@@ -18,12 +18,17 @@ public:
             }
             if(alive) st.push(inte);
         }
-        int ij=st.size();
-        vector<int> result(ij);
-        for(int idx=ij-1;idx>=0;idx--){
-            result[idx]=st.top();
+        vector<int> result;
+        while(!st.empty()){
+            result.push_back(st.top());
             st.pop();
         }
+        reverse(result.begin(),result.end());
+        return result;
+        // for(int idx=st.size()-1;idx>=0;idx--){
+        //     result[idx]=st.top();
+        //     st.pop();
+        // }
         return result;
     }
 };
