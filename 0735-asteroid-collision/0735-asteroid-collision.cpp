@@ -29,6 +29,5 @@ public:
         //     result[idx]=st.top();
         //     st.pop();
         // }
-        return result;
     }
 };
