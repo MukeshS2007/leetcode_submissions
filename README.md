@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1695-maximum-erasure-value](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1695-maximum-erasure-value) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2073-time-needed-to-buy-tickets) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Two Pointers
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0086-partition-list) |
 | [0287-find-the-duplicate-number](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0287-find-the-duplicate-number) |
 | [0962-maximum-width-ramp](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0962-maximum-width-ramp) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Stack
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0015-3sum) |
 | [0853-car-fleet](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0853-car-fleet) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Greedy
 |  |
 | ------- |
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0523-continuous-subarray-sum](https://github.com/MukeshS2007/leetcode_submissions/tree/master/0523-continuous-subarray-sum) |
 | [1695-maximum-erasure-value](https://github.com/MukeshS2007/leetcode_submissions/tree/master/1695-maximum-erasure-value) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/MukeshS2007/leetcode_submissions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Prefix Sum
 |  |
 | ------- |
